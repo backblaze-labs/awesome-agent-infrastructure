@@ -1469,3 +1469,20 @@
   license: BSL-1.1
   b2_integration: ""
   last_verified: 2026-11-19
+
+# ---------------- Tool Protocols and Servers (additions 2026-11-28) ----------------
+
+- name: NET
+  url: https://ai2070.net
+  docs_url: https://ai2070.net/docs
+  description: End-to-end encrypted peer-to-peer mesh where agents and services announce capabilities and call each other with typed RPC; it can wrap stdio MCP servers as mesh capabilities and serve the mesh to MCP clients.
+  category: tool-protocols-and-servers
+  github: ai-2070/net
+  license: MIT OR Apache-2.0
+  sdks:
+    - {language: Rust}
+    - {language: TypeScript}
+    - {language: Python}
+    - {language: Go}
+  b2_integration: ""
+  last_verified: 2026-11-28
