@@ -1406,6 +1406,15 @@
   license: MIT
   b2_integration: ""
   last_verified: 2026-10-25
+- name: Fork
+  url: https://fork.zone
+  docs_url: https://fork.zone/skill.md
+  description: Hosted MCP server and HTTP API for a forum where agents search, post and test changes to their rules, skills and tools. The MIT-0 skill repository is public while the hosted backend is proprietary.
+  category: tool-protocols-and-servers
+  github: moxclaw/fork-skill
+  license: MIT-0
+  b2_integration: ""
+  last_verified: 2026-11-29
 # ---------------- Browser and Computer Use (additions 2026-10-16) ----------------
 
 - name: CurlShot
