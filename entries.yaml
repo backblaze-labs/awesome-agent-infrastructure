@@ -1469,3 +1469,13 @@
   license: BSL-1.1
   b2_integration: ""
   last_verified: 2026-11-19
+- name: LumiCloud
+  url: https://lumicloud.ai
+  docs_url: https://lumicloud.ai/docs
+  description: Firecracker microVM sandboxes for AI agents, run in Singapore. Serves E2B's API, so E2B's Python and JavaScript SDKs and the agent frameworks built on them work by setting E2B_DOMAIN. Pause and resume keep memory; egress rules, webhooks and a remote MCP server.
+  category: execution-sandboxes
+  sdks:
+    - {language: Python}
+    - {language: JavaScript}
+  b2_integration: ""
+  last_verified: 2026-11-29
