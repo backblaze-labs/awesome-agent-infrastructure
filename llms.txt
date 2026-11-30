@@ -148,8 +148,7 @@
   - docs: https://www.daytona.io/docs
 - [E2B](https://e2b.dev): Secure cloud sandboxes for running AI-generated code. Firecracker microVMs, sub-second startup, per-session isolation.
   - docs: https://e2b.dev/docs
-- [Cloudflare Sandbox SDK](https://sandbox.cloudflare.com): SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers.
-  - docs: https://developers.cloudflare.com/sandbox/
+- [Cloudflare Sandbox SDK](https://developers.cloudflare.com/sandbox/): SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers.
 - [CubePod](https://cubepod.dev): Open-source Kata MicroVM sandbox platform with persistent writable RootFS and workspace block volumes, Copy-on-Write forks, mTLS egress secret brokering, and E2B-compatible APIs.
   - docs: https://cubepod.dev/api/
 - [Ephemeral Sandbox](https://ephemeral-sandbox.com): Open-source agent sandbox infrastructure that gives parallel coding agents isolated workspaces over one shared project base, with MCP and CLI control plus atomic publication.
@@ -172,7 +171,7 @@
   - docs: https://chaoyihuang.github.io/sandswap/
 - [Spawnbox](https://spawnbox.tulipfarm.ai): Self-hosted sandbox server for AI agents. Runs each sandbox as a Firecracker microVM (gVisor without KVM) on your own Linux hosts, with an HTTP API and CLI, pause/resume, forks, network allowlists, and secrets injected outside the sandbox.
   - docs: https://github.com/TulipFarm/spawnbox#readme
-- [Vercel Sandbox](https://vercel.com/docs/vercel-sandbox): Ephemeral compute on Vercel for running agent-generated and untrusted code, with an open-source SDK and CLI.
+- [Vercel Sandbox](https://vercel.com/docs/sandbox): Ephemeral compute on Vercel for running agent-generated and untrusted code, with an open-source SDK and CLI.
 
 ## Browser and Computer Use
 
@@ -244,7 +243,6 @@
 ## Guardrails and Governance
 
 - [Guardrails AI](https://www.guardrailsai.com): Python framework that runs input and output validators and structured-output checks on LLM calls.
-  - docs: https://docs.guardrailsai.com
 - [NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html): Toolkit for adding programmable safety and security rails to LLM and agent applications.
 - [Vulnify](https://www.vulnify.io): Runtime authorization API for AI agents. Before a tool call runs, the agent sends the proposed action and gets ALLOW, REVIEW (held for a person to approve) or BLOCK under your policies, with an audit trail. Python and TypeScript SDKs plus an MCP server.
   - docs: https://docs.vulnify.io

@@ -1517,7 +1517,7 @@
   last_verified: 2026-11-30
 
 - name: Vercel Sandbox
-  url: https://vercel.com/docs/vercel-sandbox
+  url: https://vercel.com/docs/sandbox
   description: Ephemeral compute on Vercel for running agent-generated and untrusted code, with an open-source SDK and CLI.
   category: execution-sandboxes
   github: vercel/sandbox
@@ -1526,8 +1526,7 @@
   last_verified: 2026-11-30
 
 - name: Cloudflare Sandbox SDK
-  url: https://sandbox.cloudflare.com
-  docs_url: https://developers.cloudflare.com/sandbox/
+  url: https://developers.cloudflare.com/sandbox/
   description: SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers.
   category: execution-sandboxes
   github: cloudflare/sandbox-sdk
@@ -1587,7 +1586,6 @@
 
 - name: Guardrails AI
   url: https://www.guardrailsai.com
-  docs_url: https://docs.guardrailsai.com
   description: Python framework that runs input and output validators and structured-output checks on LLM calls.
   category: guardrails-and-governance
   github: guardrails-ai/guardrails
