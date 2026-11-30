@@ -1469,3 +1469,173 @@
   license: BSL-1.1
   b2_integration: ""
   last_verified: 2026-11-19
+
+# ---------------- Memory and State (additions 2026-11-30) ----------------
+
+- name: MemOS
+  url: https://memos.openmem.net
+  docs_url: https://memos-docs.openmem.net
+  description: Open-source memory operating system for LLM agents that stores, organizes, and retrieves long-term memory across sessions.
+  category: memory-and-state
+  github: MemTensor/MemOS
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Tool Protocols and Servers (additions 2026-11-30) ----------------
+
+- name: agentgateway
+  url: https://agentgateway.dev
+  docs_url: https://agentgateway.dev/docs/
+  description: Open-source proxy and gateway for agent traffic, connecting AI agents to MCP servers, A2A agents, and LLM providers with authorization, observability, and traffic policies.
+  category: tool-protocols-and-servers
+  github: agentgateway/agentgateway
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: FastMCP
+  url: https://gofastmcp.com
+  description: Python framework for building Model Context Protocol servers and clients, with decorator-based tool, resource, and prompt definitions.
+  category: tool-protocols-and-servers
+  github: PrefectHQ/fastmcp
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Execution Sandboxes (additions 2026-11-30) ----------------
+
+- name: microsandbox
+  url: https://docs.microsandbox.dev
+  description: Local-first microVM runtime and library for running untrusted code and agent workloads in isolated sandboxes.
+  category: execution-sandboxes
+  github: superradcompany/microsandbox
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Vercel Sandbox
+  url: https://vercel.com/docs/vercel-sandbox
+  description: Ephemeral compute on Vercel for running agent-generated and untrusted code, with an open-source SDK and CLI.
+  category: execution-sandboxes
+  github: vercel/sandbox
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Cloudflare Sandbox SDK
+  url: https://sandbox.cloudflare.com
+  docs_url: https://developers.cloudflare.com/sandbox/
+  description: SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers.
+  category: execution-sandboxes
+  github: cloudflare/sandbox-sdk
+  license: Apache-2.0
+  sdks:
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Browser and Computer Use (additions 2026-11-30) ----------------
+
+- name: Stagehand
+  url: https://stagehand.dev
+  docs_url: https://docs.stagehand.dev
+  description: Browser automation SDK that combines code with natural-language actions to act on, extract data from, and observe web pages.
+  category: browser-and-computer-use
+  github: browserbase/stagehand
+  license: MIT
+  sdks:
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Steel Browser
+  url: https://steel.dev
+  docs_url: https://docs.steel.dev
+  description: Self-hostable browser API with session-managed Chromium instances for AI agents and web automation.
+  category: browser-and-computer-use
+  github: steel-dev/steel-browser
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Cua
+  url: https://cua.ai
+  docs_url: https://docs.cua.ai
+  description: Open-source drivers and cross-OS sandboxes for building and benchmarking computer-use agents on macOS, Linux, and Windows.
+  category: browser-and-computer-use
+  github: trycua/cua
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Observability and Evaluation (additions 2026-11-30) ----------------
+
+- name: Promptfoo
+  url: https://promptfoo.dev
+  docs_url: https://www.promptfoo.dev/docs/intro/
+  description: CLI and library for evaluating and red-teaming LLM applications and agents, with declarative test cases and CI integration.
+  category: observability-and-evaluation
+  github: promptfoo/promptfoo
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Guardrails and Governance (additions 2026-11-30) ----------------
+
+- name: Guardrails AI
+  url: https://www.guardrailsai.com
+  docs_url: https://docs.guardrailsai.com
+  description: Python framework that runs input and output validators and structured-output checks on LLM calls.
+  category: guardrails-and-governance
+  github: guardrails-ai/guardrails
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: NVIDIA NeMo Guardrails
+  url: https://docs.nvidia.com/nemo/guardrails/latest/index.html
+  description: Toolkit for adding programmable safety and security rails to LLM and agent applications.
+  category: guardrails-and-governance
+  github: NVIDIA-NeMo/Guardrails
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Vector Databases (additions 2026-11-30) ----------------
+
+- name: Vespa
+  url: https://vespa.ai
+  docs_url: https://docs.vespa.ai
+  description: Open-source search and serving platform with vector, hybrid, and text retrieval, plus ranking and inference at query time.
+  category: vector-databases
+  github: vespa-engine/vespa
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+# ---------------- Templates and Example Projects (additions 2026-11-30) ----------------
+
+- name: awesome-llm-apps
+  url: https://github.com/Shubhamsaboo/awesome-llm-apps
+  description: Collection of runnable LLM application examples, including AI agents, multi-agent teams, MCP agents, and RAG apps.
+  category: templates-and-example-projects
+  github: Shubhamsaboo/awesome-llm-apps
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-11-30
+
+- name: Claude Cookbooks
+  url: https://github.com/anthropics/claude-cookbooks
+  description: Notebooks and recipes for building with Claude, covering tool use, agents, retrieval, and evaluation.
+  category: templates-and-example-projects
+  github: anthropics/claude-cookbooks
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-11-30
