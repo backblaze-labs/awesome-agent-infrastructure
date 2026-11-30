@@ -121,7 +121,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 - **[Daytona](https://www.daytona.io)** – Open-source dev-environment manager; Daytona Sandboxes expose a sandbox API for agents and CI pipelines. [Docs](https://www.daytona.io/docs)
 - **[E2B](https://e2b.dev)** – Secure cloud sandboxes for running AI-generated code. Firecracker microVMs, sub-second startup, per-session isolation. [Docs](https://e2b.dev/docs) | SDK: Python, JavaScript
-- **[Cloudflare Sandbox SDK](https://sandbox.cloudflare.com)** – SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers. [Docs](https://developers.cloudflare.com/sandbox/) | SDK: TypeScript
+- **[Cloudflare Sandbox SDK](https://developers.cloudflare.com/sandbox/)** – SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers. SDK: TypeScript
 - **[CubePod](https://cubepod.dev)** – Open-source Kata MicroVM sandbox platform with persistent writable RootFS and workspace block volumes, Copy-on-Write forks, mTLS egress secret brokering, and E2B-compatible APIs. [Docs](https://cubepod.dev/api/) | SDK: Python, TypeScript
 - **[Ephemeral Sandbox](https://ephemeral-sandbox.com)** – Open-source agent sandbox infrastructure that gives parallel coding agents isolated workspaces over one shared project base, with MCP and CLI control plus atomic publication. [Docs](https://ephemeral-sandbox.com/docs)
 - **[kosa8](https://kosa8.com)** – MicroVM agent sandboxes with their own kernel, run locally or on kosa8 Cloud, with host-enforced egress allow-lists, host-side API key injection, and checkpoint, rewind and fork. CLI, Docker-compatible API and MCP server. [Docs](https://docs.kosa8.com) | SDK: TypeScript, Python
@@ -135,7 +135,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** – Local-first agent runtime and MCP bridge for auditable sessions, sandboxed execution, approvals, and Docker/Kubernetes-backed workflows. [Docs](https://github.com/sandbaseai/sandbase-harness/blob/main/docs/mcp-install.md)
 - **[Sandswap](https://github.com/ChaoyiHuang/sandswap)** – MicroVM sandbox runtime that decouples compute from disk, mounting an agent's rootfs directory into a reusable microVM, with HTTP and MCP interfaces for command execution. [Docs](https://chaoyihuang.github.io/sandswap/)
 - **[Spawnbox](https://spawnbox.tulipfarm.ai)** – Self-hosted sandbox server for AI agents. Runs each sandbox as a Firecracker microVM (gVisor without KVM) on your own Linux hosts, with an HTTP API and CLI, pause/resume, forks, network allowlists, and secrets injected outside the sandbox. [Docs](https://github.com/TulipFarm/spawnbox#readme)
-- **[Vercel Sandbox](https://vercel.com/docs/vercel-sandbox)** – Ephemeral compute on Vercel for running agent-generated and untrusted code, with an open-source SDK and CLI.
+- **[Vercel Sandbox](https://vercel.com/docs/sandbox)** – Ephemeral compute on Vercel for running agent-generated and untrusted code, with an open-source SDK and CLI.
 
 ## Browser and Computer Use
 
@@ -183,7 +183,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 > Runtime policy, authorization, and approval layers that gate what agents are allowed to do.
 
-- **[Guardrails AI](https://www.guardrailsai.com)** – Python framework that runs input and output validators and structured-output checks on LLM calls. [Docs](https://docs.guardrailsai.com) | SDK: Python
+- **[Guardrails AI](https://www.guardrailsai.com)** – Python framework that runs input and output validators and structured-output checks on LLM calls. SDK: Python
 - **[NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html)** – Toolkit for adding programmable safety and security rails to LLM and agent applications. SDK: Python
 - **[Vulnify](https://www.vulnify.io)** – Runtime authorization API for AI agents. Before a tool call runs, the agent sends the proposed action and gets ALLOW, REVIEW (held for a person to approve) or BLOCK under your policies, with an audit trail. Python and TypeScript SDKs plus an MCP server. [Docs](https://docs.vulnify.io) | SDK: Python, TypeScript
 
