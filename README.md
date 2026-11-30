@@ -80,6 +80,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Hindsight](https://hindsight.vectorize.io)** – Open-source agent memory system using biomimetic data structures. Organises memories into world facts, experiences, and mental models; TEMPR retrieval combines semantic, keyword, graph, and temporal search. [Docs](https://hindsight.vectorize.io/docs) | SDK: Python, TypeScript
 - **[Honcho](https://honcho.dev)** – Memory infrastructure for stateful agents. Stores messages to per-peer sessions, runs background reasoning to build user representations, and returns curated context via a fast query API. [Docs](https://docs.honcho.dev) | SDK: Python
 - **[Hyperconsciousness](https://github.com/louis030195/hyperconsciousness)** – Developer-alpha Rust knowledge store with encrypted, append-only records, device sync, and MCP retrieval through scoped, expiring grants. [Docs](https://github.com/louis030195/hyperconsciousness/blob/main/README.md)
+- **[MemOS](https://memos.openmem.net)** – Open-source memory operating system for LLM agents that stores, organizes, and retrieves long-term memory across sessions. [Docs](https://memos-docs.openmem.net)
 - **[Puppyone](https://www.puppyone.ai)** – File system for agents. Connect, govern, version, and share context across agent workflows. [Docs](https://www.puppyone.ai/doc)
 - **[Redis Agent Memory Server](https://github.com/redis/agent-memory-server)** – Memory layer for AI agents backed by Redis. Two-tier working + long-term memory, semantic/keyword/hybrid search, REST and MCP interfaces, and multi-LLM provider support. [Docs](https://github.com/redis/agent-memory-server/blob/main/README.md) | SDK: Python
 - **[ReMe](https://github.com/agentscope-ai/ReMe)** – Memory management kit for AI agents. Conversation compaction, long-term file-based and vector memory, semantic search; compresses context by up to 99.5% while retaining critical facts. [Docs](https://github.com/agentscope-ai/ReMe/blob/main/README.md) | SDK: Python
@@ -97,12 +98,14 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[MCP TypeScript SDK](https://github.com/modelcontextprotocol/typescript-sdk)** – Official TypeScript SDK for MCP servers and clients. SDK: TypeScript
 - **[Anthropic Model Context Protocol](https://modelcontextprotocol.io)** – Open protocol for connecting AI applications to tools and data sources. Spec, reference servers, and official SDKs. [Docs](https://modelcontextprotocol.io/introduction)
 - **[Agent2Agent Protocol (A2A)](https://github.com/a2aproject/A2A)** – Open protocol for communication and interoperability between AI agents. JSON-RPC 2.0 over HTTP with SDKs for Python, Go, JS, Java, and .NET. [Docs](https://a2a-protocol.org)
+- **[agentgateway](https://agentgateway.dev)** – Open-source proxy and gateway for agent traffic, connecting AI agents to MCP servers, A2A agents, and LLM providers with authorization, observability, and traffic policies. [Docs](https://agentgateway.dev/docs/)
 - **[Aident Loadout](https://aident.ai)** – Hosted remote MCP server (Streamable HTTP, OAuth) that lets agents search app integrations and 400+ Skills by intent and run actions, with credentials kept in a vault, cost preflight, and an audit log of every call. [Docs](https://docs.aident.ai/loadout/mcp) | SDK: TypeScript
 - **[AWS MCP Servers](https://awslabs.github.io/mcp/)** – Suite of 53 open-source MCP servers for AWS services — CloudFormation, Bedrock, DynamoDB, EKS, S3, and more. [Docs](https://awslabs.github.io/mcp/)
 - **[Bifrost](https://github.com/maximhq/bifrost)** – Self-hosted LLM and MCP gateway with OpenAI-compatible APIs, multi-provider routing, fallbacks, virtual keys, tool filtering, and OpenTelemetry observability. [Docs](https://docs.getbifrost.ai/overview)
 - **[BrewPage MCP](https://brewpage.app)** – MCP server and REST API that let agents publish HTML pages, Markdown, JSON, key-value data and files to shareable HTTPS links without an account or API key. Hosted Streamable HTTP endpoint at https://brewpage.app/mcp; content is temporary (expires). [Docs](https://kochetkov-ma.github.io/brewpage-openapi/) | SDK: TypeScript
 - **[Composio](https://composio.dev)** – Tool-integration SDK for AI agents. 1000+ pre-built tool connectors (GitHub, Slack, Jira, etc.) with managed auth and sandboxed execution. [Docs](https://docs.composio.dev) | SDK: Python, TypeScript
 - **[Docsy](https://docsy.remcp.site)** – Hosted OAuth 2.1 MCP for querying version-specific public developer documentation with original source links. Five read-only tools; the MIT plugin is public while the hosted backend is proprietary. [Docs](https://github.com/getremcp/docsy-plugin/blob/main/docs/GETTING-STARTED.md)
+- **[FastMCP](https://gofastmcp.com)** – Python framework for building Model Context Protocol servers and clients, with decorator-based tool, resource, and prompt definitions. SDK: Python
 - **[Headroom](https://github.com/chopratejas/headroom)** – Context compression layer for AI agents. Compresses tool outputs, logs, RAG chunks, and files 60-95% before they reach the LLM; runs as a library, proxy, or MCP server with reversible compression. SDK: Python
 - **[IBM ContextForge](https://ibm.github.io/mcp-context-forge/latest/)** – Open-source MCP/A2A/REST gateway and registry. Federates MCP servers, A2A agents, and REST/gRPC APIs behind a single governed endpoint with auth, rate limiting, and OpenTelemetry tracing. [Docs](https://ibm.github.io/mcp-context-forge/latest/) | SDK: Python
 - **[kc-agent (KubeStellar Console)](https://github.com/kubestellar/console)** – MCP bridge that exposes multi-cluster Kubernetes resources (pods, deployments, namespaces, events, Helm releases) as MCP tools so MCP-compatible agents can query live fleet data. Standalone HTTP/WS daemon; no cluster-side install. [Docs](https://github.com/kubestellar/console#kc-agent-bridge-self-hosted-console-to-your-clusters)
@@ -118,10 +121,12 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 - **[Daytona](https://www.daytona.io)** – Open-source dev-environment manager; Daytona Sandboxes expose a sandbox API for agents and CI pipelines. [Docs](https://www.daytona.io/docs)
 - **[E2B](https://e2b.dev)** – Secure cloud sandboxes for running AI-generated code. Firecracker microVMs, sub-second startup, per-session isolation. [Docs](https://e2b.dev/docs) | SDK: Python, JavaScript
+- **[Cloudflare Sandbox SDK](https://sandbox.cloudflare.com)** – SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers. [Docs](https://developers.cloudflare.com/sandbox/) | SDK: TypeScript
 - **[CubePod](https://cubepod.dev)** – Open-source Kata MicroVM sandbox platform with persistent writable RootFS and workspace block volumes, Copy-on-Write forks, mTLS egress secret brokering, and E2B-compatible APIs. [Docs](https://cubepod.dev/api/) | SDK: Python, TypeScript
 - **[Ephemeral Sandbox](https://ephemeral-sandbox.com)** – Open-source agent sandbox infrastructure that gives parallel coding agents isolated workspaces over one shared project base, with MCP and CLI control plus atomic publication. [Docs](https://ephemeral-sandbox.com/docs)
 - **[kosa8](https://kosa8.com)** – MicroVM agent sandboxes with their own kernel, run locally or on kosa8 Cloud, with host-enforced egress allow-lists, host-side API key injection, and checkpoint, rewind and fork. CLI, Docker-compatible API and MCP server. [Docs](https://docs.kosa8.com) | SDK: TypeScript, Python
 - **[Lizard Sandboxes](https://lizard.build/sandboxes)** – Managed sandboxes for agent code with a Firecracker microVM runtime, snapshots, live forks, and TypeScript/Python SDKs. [Docs](https://lizard.build/docs/sandboxes/) | SDK: TypeScript, Python
+- **[microsandbox](https://docs.microsandbox.dev)** – Local-first microVM runtime and library for running untrusted code and agent workloads in isolated sandboxes.
 - **[Microsoft Agent Governance Toolkit](https://github.com/microsoft/agent-governance-toolkit)** – Runtime policy enforcement for autonomous agents. Zero-trust identity, execution sandboxing, sub-millisecond policy checks; covers all 10 OWASP Agentic Top 10 risks. SDK: Python, TypeScript
 - **[Modal Sandboxes](https://modal.com/docs/guide/sandbox)** – Serverless sandbox primitive inside Modal. Arbitrary container execution, ephemeral filesystems, strict network policies.
 - **[OnlineCompiler.io](https://onlinecompiler.io)** – Code execution API and remote MCP server that run each program in a new gVisor container with no network, in 46 languages, and can judge the output against test cases. [Docs](https://onlinecompiler.io/docs) | SDK: Python, JavaScript
@@ -130,6 +135,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[SandBase Harness](https://github.com/sandbaseai/sandbase-harness)** – Local-first agent runtime and MCP bridge for auditable sessions, sandboxed execution, approvals, and Docker/Kubernetes-backed workflows. [Docs](https://github.com/sandbaseai/sandbase-harness/blob/main/docs/mcp-install.md)
 - **[Sandswap](https://github.com/ChaoyiHuang/sandswap)** – MicroVM sandbox runtime that decouples compute from disk, mounting an agent's rootfs directory into a reusable microVM, with HTTP and MCP interfaces for command execution. [Docs](https://chaoyihuang.github.io/sandswap/)
 - **[Spawnbox](https://spawnbox.tulipfarm.ai)** – Self-hosted sandbox server for AI agents. Runs each sandbox as a Firecracker microVM (gVisor without KVM) on your own Linux hosts, with an HTTP API and CLI, pause/resume, forks, network allowlists, and secrets injected outside the sandbox. [Docs](https://github.com/TulipFarm/spawnbox#readme)
+- **[Vercel Sandbox](https://vercel.com/docs/vercel-sandbox)** – Ephemeral compute on Vercel for running agent-generated and untrusted code, with an open-source SDK and CLI.
 
 ## Browser and Computer Use
 
@@ -141,9 +147,12 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Agent QA](https://github.com/vostride/agent-qa)** – TypeScript QA agent for natural-language web and mobile tests, persistent test memory, self-healing flows, and MCP-driven execution. [Docs](https://vostride.com/docs/agent-qa) | SDK: Node
 - **[Browserbase](https://www.browserbase.com)** – Managed headless browsers for AI agents. Session recording, proxying, CAPTCHA handling, and a Stagehand framework. [Docs](https://docs.browserbase.com) | SDK: Python, Node
 - **[Cloudbrowser](https://cloudbrowser.tv)** – Persistent remote Chrome for AI agent workflows. Isolated browser profiles connect through scoped CDP links; pause and resume preserve the browser profile, and Live View lets operators inspect the full desktop. [Docs](https://cloudbrowser.tv/docs)
+- **[Cua](https://cua.ai)** – Open-source drivers and cross-OS sandboxes for building and benchmarking computer-use agents on macOS, Linux, and Windows. [Docs](https://docs.cua.ai)
 - **[CurlShot](https://curlshot.com)** – Hosted screenshot API and remote MCP server that lets agents see rendered web pages. Returns an image, PDF, or scrolling video, with full-page capture, device presets, dark mode, and single-element capture by CSS selector. [Docs](https://curlshot.com/docs)
 - **[rea-captcha](https://github.com/masakaai/rea-captcha)** – Handles browser-agent tasks interrupted by CAPTCHA while keeping the caller-owned session through an authorized test action or human handoff and requiring fresh evidence before resuming. [Docs](https://github.com/masakaai/rea-captcha#readme) | SDK: TypeScript
 - **[ReMCP](https://remcp.site)** – OAuth MCP for file, terminal, browser and desktop actions on explicitly user-paired computers. Operations may change device state; MIT runtime is public while the managed relay is proprietary. [Docs](https://github.com/getremcp/remcp/blob/main/README.md)
+- **[Stagehand](https://stagehand.dev)** – Browser automation SDK that combines code with natural-language actions to act on, extract data from, and observe web pages. [Docs](https://docs.stagehand.dev) | SDK: TypeScript
+- **[Steel Browser](https://steel.dev)** – Self-hostable browser API with session-managed Chromium instances for AI agents and web automation. [Docs](https://docs.steel.dev)
 
 ## Observability and Evaluation
 
@@ -165,6 +174,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[MLflow](https://mlflow.org)** – Open-source AI engineering platform with LLM/agent tracing built on OpenTelemetry, 50+ eval metrics, prompt management, and an AI gateway. Supports 60+ agent frameworks. [Docs](https://mlflow.org/docs/latest/llms/tracing/index.html) | SDK: Python
 - **[OpenClaw Monitor](https://github.com/flik2002/openclaw-monitor)** – Open-source monitoring dashboard for OpenClaw AI agents. Tracks token usage, sessions and weekly trends from local agent data. [Docs](https://github.com/flik2002/openclaw-monitor#readme)
 - **[OpenLLMetry](https://github.com/traceloop/openllmetry)** – OpenTelemetry-based instrumentation for LLM apps. Drop-in tracing for OpenAI, Anthropic, LangChain, LlamaIndex, and major vector DBs. SDK: Python, TypeScript
+- **[Promptfoo](https://promptfoo.dev)** – CLI and library for evaluating and red-teaming LLM applications and agents, with declarative test cases and CI integration. [Docs](https://www.promptfoo.dev/docs/intro/)
 - **[Spend Brake](https://spendbrake.dev)** – Self-hostable egress proxy that prices each paid API call an agent makes (search, maps, SMS, custom APIs) and refuses it with 402 once a hard dollar cap per key, agent or session would be crossed. Loop detection, kill switch, Prometheus metrics and OpenTelemetry spans. [Docs](https://docs.spendbrake.dev) | SDK: JavaScript
 - **[TapVow](https://github.com/theluckystrike/tapvow)** – Open-source local gateway that gives each AI agent a signed spending limit. Refuses over-budget LLM and x402 calls before they reach the provider and records a receipt for every call. Drops in via ANTHROPIC_BASE_URL / OPENAI_BASE_URL. [Docs](https://github.com/theluckystrike/tapvow#readme)
 - **[TruLens](https://github.com/truera/trulens)** – Open-source evaluation and tracking for LLM apps and agents. RAG Triad metrics, feedback functions, and experiment comparison dashboard. [Docs](https://www.trulens.org/docs/) | SDK: Python
@@ -173,6 +183,8 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 > Runtime policy, authorization, and approval layers that gate what agents are allowed to do.
 
+- **[Guardrails AI](https://www.guardrailsai.com)** – Python framework that runs input and output validators and structured-output checks on LLM calls. [Docs](https://docs.guardrailsai.com) | SDK: Python
+- **[NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html)** – Toolkit for adding programmable safety and security rails to LLM and agent applications. SDK: Python
 - **[Vulnify](https://www.vulnify.io)** – Runtime authorization API for AI agents. Before a tool call runs, the agent sends the proposed action and gets ALLOW, REVIEW (held for a person to approve) or BLOCK under your policies, with an audit trail. Python and TypeScript SDKs plus an MCP server. [Docs](https://docs.vulnify.io) | SDK: Python, TypeScript
 
 ## Retrieval and RAG
@@ -197,12 +209,15 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[pgvector](https://github.com/pgvector/pgvector)** – Open-source vector similarity extension for Postgres. Exact and approximate nearest-neighbour with HNSW and IVFFlat.
 - **[Weaviate](https://weaviate.io)** – Vector search with built-in vectorization modules and a schema-aware GraphQL API. [Docs](https://weaviate.io/developer/)
 - **[LanceDB](https://lancedb.com)** – Serverless vector database on the Lance columnar format. Zero-copy, versioned, runs directly over S3-compatible storage. [Docs](https://lancedb.github.io/lancedb/) | SDK: Python, Rust, Node
+- **[Vespa](https://vespa.ai)** – Open-source search and serving platform with vector, hybrid, and text retrieval, plus ranking and inference at query time. [Docs](https://docs.vespa.ai)
 
 ## Templates and Example Projects
 
 > Reference implementations, demos, and starter projects.
 
 - **[Awesome MCP Servers](https://github.com/punkpeye/awesome-mcp-servers)** – Community-maintained catalogue of MCP servers. Useful reference when deciding what to build vs. adopt.
+- **[awesome-llm-apps](https://github.com/Shubhamsaboo/awesome-llm-apps)** – Collection of runnable LLM application examples, including AI agents, multi-agent teams, MCP agents, and RAG apps.
+- **[Claude Cookbooks](https://github.com/anthropics/claude-cookbooks)** – Notebooks and recipes for building with Claude, covering tool use, agents, retrieval, and evaluation.
 - **[LangGraph Examples](https://github.com/langchain-ai/langgraph/tree/main/examples)** – Reference LangGraph flows — ReAct agents, human-in-the-loop, multi-agent collaboration.
 - **[OpenAI Agents Python Examples](https://github.com/openai/openai-agents-python/tree/main/examples)** – Official examples for the OpenAI Agents SDK — handoffs, voice, parallelism, guardrails.
 
