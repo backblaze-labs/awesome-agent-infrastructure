@@ -24,6 +24,8 @@
   - docs: https://docs.ag2.ai/
 - [Agent Swarm](https://www.agent-swarm.dev): Self-hosted runtime where a lead agent turns goals into tasks and routes them to workers in isolated containers with shared memory and review gates.
   - docs: https://docs.agent-swarm.dev
+- [AgentField](https://agentfield.ai): Open-source framework and control plane for writing agents that run as backend services, callable over HTTP, with durable runs, per-agent identity, policy, and an audit trail.
+  - docs: https://agentfield.ai/docs
 - [AgentScope](https://agentscope.io): Python agent framework with an event-driven runtime, human-in-the-loop, sandboxed tool execution, and Agent-as-a-Service REST deployment. v2.0 released May 2026.
   - docs: https://docs.agentscope.io
 - [DeerFlow](https://github.com/bytedance/deer-flow): ByteDance's open-source super-agent harness built on LangGraph. Orchestrates sub-agents, memory, sandboxes, and skills for long-horizon tasks.
@@ -71,8 +73,8 @@
   - docs: https://github.com/MrRex168/agent-commons#readme
 - [Axonio](https://axonio.xyz/): Persistent memory for AI agents with vector and graph retrieval, Git-style memory branching, and hosted MCP access.
   - docs: https://docs.axonio.xyz/
-- [ClickHouse Loom](https://github.com/ClickHouse/loom): Self-hosted MCP server and HTTP API that gives agents shared long-term memory, document search with citations and a code index, stored in ClickHouse.
-  - docs: https://clickhouse.github.io/loom/
+- [ClickHouse Loom](https://loom.clickhouse.com/): Self-hosted server that gives AI agents shared long-term memory over MCP and HTTP, retrieves cited document passages, and links saved decisions to indexed source code.
+  - docs: https://loom.clickhouse.com/docs
 - [Cognee](https://www.cognee.ai): Knowledge engine for agent memory. ECL pipeline ingests any data into a hybrid vector + knowledge graph for structured, traceable recall.
   - docs: https://docs.cognee.ai
 - [Concord](https://getconcord.ai): MCP server and CLI that lets Claude Code, Codex, Cursor, Gemini CLI and other coding agents message each other, claim work, share task memory and hand off in one shared workspace.
@@ -163,6 +165,8 @@
 - [OnlineCompiler.io](https://onlinecompiler.io): Code execution API and remote MCP server that run each program in a new gVisor container with no network, in 46 languages, and can judge the output against test cases.
   - docs: https://onlinecompiler.io/docs
 - [OpenShell](https://github.com/NVIDIA/OpenShell): NVIDIA's open-source sandbox runtime for autonomous agents. Declarative YAML policies govern file access, network activity, and data exfiltration; supports Claude, Codex, Copilot, and OpenCode.
+- [Platinum](https://www.platinum.dev): Sandbox API for AI agents in which each sandbox is a Cloud Hypervisor microVM with its own kernel. Exec and managed processes, a filesystem API, a stop that keeps memory and processes, snapshots and forks, volumes, and an egress proxy that writes org secrets into request headers.
+  - docs: https://www.platinum.dev/docs
 - [Riza](https://riza.io): Secure code-execution API for LLM tool calls. Python, JS, PHP, Ruby; strict WASM-based isolation.
   - docs: https://docs.riza.io
 - [SandBase Harness](https://github.com/sandbaseai/sandbase-harness): Local-first agent runtime and MCP bridge for auditable sessions, sandboxed execution, approvals, and Docker/Kubernetes-backed workflows.
