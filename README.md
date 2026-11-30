@@ -183,7 +183,6 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 > Runtime policy, authorization, and approval layers that gate what agents are allowed to do.
 
-- **[Guardrails AI](https://www.guardrailsai.com)** – Python framework that runs input and output validators and structured-output checks on LLM calls. SDK: Python
 - **[NVIDIA NeMo Guardrails](https://docs.nvidia.com/nemo/guardrails/latest/index.html)** – Toolkit for adding programmable safety and security rails to LLM and agent applications. SDK: Python
 - **[Vulnify](https://www.vulnify.io)** – Runtime authorization API for AI agents. Before a tool call runs, the agent sends the proposed action and gets ALLOW, REVIEW (held for a person to approve) or BLOCK under your policies, with an audit trail. Python and TypeScript SDKs plus an MCP server. [Docs](https://docs.vulnify.io) | SDK: Python, TypeScript
 
