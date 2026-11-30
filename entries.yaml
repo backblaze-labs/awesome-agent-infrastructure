@@ -1469,3 +1469,15 @@
   license: BSL-1.1
   b2_integration: ""
   last_verified: 2026-11-19
+
+- name: Nibify
+  url: https://nibify.app
+  docs_url: https://nibify.app/docs
+  description: Human-in-the-loop API through which an AI agent sends a pre-filled form, list, choice or approve/decline request to a person's phone and gets the answer back as structured data, with delivered, read and answered status.
+  category: guardrails-and-governance
+  github: nibify/nibify-sdk
+  license: MIT
+  sdks:
+    - {language: TypeScript (npm install @nibify/sdk)}
+  b2_integration: ""
+  last_verified: 2026-11-30
