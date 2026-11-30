@@ -1584,17 +1584,6 @@
 
 # ---------------- Guardrails and Governance (additions 2026-11-30) ----------------
 
-- name: Guardrails AI
-  url: https://www.guardrailsai.com
-  description: Python framework that runs input and output validators and structured-output checks on LLM calls.
-  category: guardrails-and-governance
-  github: guardrails-ai/guardrails
-  license: Apache-2.0
-  sdks:
-    - {language: Python}
-  b2_integration: ""
-  last_verified: 2026-11-30
-
 - name: NVIDIA NeMo Guardrails
   url: https://docs.nvidia.com/nemo/guardrails/latest/index.html
   description: Toolkit for adding programmable safety and security rails to LLM and agent applications.
