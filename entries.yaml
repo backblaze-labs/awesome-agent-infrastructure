@@ -1519,6 +1519,17 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Scalekit
+  url: https://www.scalekit.com
+  docs_url: https://docs.scalekit.com/agentkit/
+  description: Tool-calling layer for AI agents that connects them to 1,100+ apps through one MCP endpoint or SDK, runs each tool call with the end user's own connected account from a token vault, and limits each agent to the tools it is given.
+  category: tool-protocols-and-servers
+  sdks:
+    - {language: Python}
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2026-12-01
+
 # ---------------- Execution Sandboxes (additions 2026-11-30) ----------------
 
 - name: microsandbox
@@ -1650,14 +1661,3 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
-
-- name: Scalekit
-  url: https://www.scalekit.com
-  docs_url: https://docs.scalekit.com/agentkit/
-  description: Tool-calling layer for AI agents that connects them to 1,100+ apps through one MCP endpoint or SDK, runs each tool call with the end user's own connected account from a token vault, and limits each agent to the tools it is given.
-  category: tool-protocols-and-servers
-  sdks:
-    - {language: Python}
-    - {language: TypeScript}
-  b2_integration: ""
-  last_verified: 2026-12-01
