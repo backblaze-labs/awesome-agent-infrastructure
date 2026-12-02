@@ -1596,6 +1596,18 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Agnost AI
+  url: https://agnost.ai
+  docs_url: https://docs.agnost.ai
+  description: Hosted, OpenTelemetry-native monitoring for AI agents in production (chat, voice, copilots, MCP servers). Finds failures and user frustration across whole conversations, turns them into evals, and opens fixes as pull requests.
+  category: observability-and-evaluation
+  sdks:
+    - {language: Python}
+    - {language: TypeScript}
+    - {language: Go}
+  b2_integration: ""
+  last_verified: 2026-12-02
+
 # ---------------- Guardrails and Governance (additions 2026-11-30) ----------------
 
 - name: NVIDIA NeMo Guardrails
