@@ -1609,6 +1609,17 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Emisar
+  url: https://emisar.dev
+  docs_url: https://emisar.dev/docs/mcp-reference
+  description: Runtime policy and approval layer for infrastructure actions requested by AI agents over MCP, with self-hosted runners and audit records.
+  category: guardrails-and-governance
+  github: AndrewDryga/emisar
+  license: Apache-2.0 AND BSL-1.1
+  sdks: []
+  b2_integration: ""
+  last_verified: 2026-12-04
+
 # ---------------- Vector Databases (additions 2026-11-30) ----------------
 
 - name: Vespa
