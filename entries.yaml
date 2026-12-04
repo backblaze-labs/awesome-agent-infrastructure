@@ -1519,6 +1519,18 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Kling AI MCP
+  url: https://kling.ai/app/mcp/guide
+  docs_url: https://kling.ai/dev
+  description: Official OAuth 2.1 Streamable HTTP MCP server, Agent Skills, and CLI for generating and editing videos, images, and reusable Elements from AI agents.
+  category: tool-protocols-and-servers
+  github: klingai-tech/claude-plugin
+  license: MIT
+  sdks:
+    - {language: JavaScript}
+  b2_integration: ""
+  last_verified: 2026-12-04
+
 # ---------------- Execution Sandboxes (additions 2026-11-30) ----------------
 
 - name: microsandbox
