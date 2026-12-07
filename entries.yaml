@@ -1496,6 +1496,17 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Alook
+  url: https://alook.ai
+  docs_url: https://github.com/alookai/alook#readme
+  description: Shared channels and a CLI let people and locally running coding agents exchange messages and coordinate work.
+  category: memory-and-state
+  github: alookai/alook
+  license: Apache-2.0
+  sdks: []
+  b2_integration: ""
+  last_verified: 2026-12-07
+
 # ---------------- Tool Protocols and Servers (additions 2026-11-30) ----------------
 
 - name: agentgateway
