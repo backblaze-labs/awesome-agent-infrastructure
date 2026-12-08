@@ -182,6 +182,19 @@
   b2_integration: ""
   last_verified: 2026-11-21
 
+- name: Clear Ideas Agent Runtime
+  url: https://clearideas.com/open-source/agent-runtime
+  docs_url: https://agent-runtime.clearideas.com/
+  description: An Apache-2.0 runtime for declarative AI agents with TypeScript and Python SDKs, durable checkpoints, human approvals, host-controlled tools, and an OpenAI-compatible serving API.
+  category: agent-frameworks
+  github: clearideas/agent-runtime
+  license: Apache-2.0
+  sdks:
+    - {language: TypeScript}
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-12-08
+
 # ---------------- Memory and State ----------------
 
 - name: Letta
