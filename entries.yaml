@@ -1584,6 +1584,16 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Revyl
+  url: https://revyl.com
+  docs_url: https://docs.revyl.com
+  description: Cloud iOS simulators, Android emulators, web browsers and macOS computers that coding agents drive through a CLI or a hosted MCP server to run an app, step through it in plain language, check each screen with a screenshot and run end-to-end tests.
+  category: browser-and-computer-use
+  github: RevylAI/revyl-cli
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-12-13
+
 # ---------------- Observability and Evaluation (additions 2026-11-30) ----------------
 
 - name: Promptfoo
