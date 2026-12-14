@@ -1650,3 +1650,11 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
+
+- name: API.market MCP Gateway
+  url: https://api.market/mcp
+  docs_url: https://docs.api.market
+  description: Hosted remote MCP server (Streamable HTTP, OAuth or API key) that gives agents the API.market catalog through one connection. The agent searches for a tool by task, reads its input schema and calls the API, covering image and video generation, web scraping, flight data, geocoding and finance data.
+  category: tool-protocols-and-servers
+  b2_integration: ""
+  last_verified: 2026-12-14
