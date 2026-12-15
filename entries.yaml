@@ -1650,3 +1650,16 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
+
+- name: Sprites
+  url: https://fly.io/sprites/
+  docs_url: https://docs.fly.io/sprites
+  description: Persistent, hardware-isolated Linux microVMs from Fly.io with checkpoints, forking and an HTTP exec API; they sleep when idle and wake on the next request.
+  category: execution-sandboxes
+  sdks:
+    - {language: JavaScript}
+    - {language: Python}
+    - {language: Go}
+    - {language: Elixir}
+  b2_integration: ""
+  last_verified: 2026-12-15
