@@ -122,6 +122,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 - **[Daytona](https://www.daytona.io)** – Open-source dev-environment manager; Daytona Sandboxes expose a sandbox API for agents and CI pipelines. [Docs](https://www.daytona.io/docs)
 - **[E2B](https://e2b.dev)** – Secure cloud sandboxes for running AI-generated code. Firecracker microVMs, sub-second startup, per-session isolation. [Docs](https://e2b.dev/docs) | SDK: Python, JavaScript
+- **[B3IQ](https://b3iq.org/platform/sandboxes)** – Managed isolated Linux microVM sandboxes for AI agents with snapshots, forking, egress Vault secret injection, and remote MCP. [Docs](https://docs.b3iq.org/platform/sandboxes) | SDK: TypeScript, Python
 - **[Cloudflare Sandbox SDK](https://developers.cloudflare.com/sandbox/)** – SDK for running sandboxed code execution environments, with command, file, and process APIs, from Cloudflare Workers. SDK: TypeScript
 - **[CubePod](https://cubepod.dev)** – Open-source Kata MicroVM sandbox platform with persistent writable RootFS and workspace block volumes, Copy-on-Write forks, mTLS egress secret brokering, and E2B-compatible APIs. [Docs](https://cubepod.dev/api/) | SDK: Python, TypeScript
 - **[Ephemeral Sandbox](https://ephemeral-sandbox.com)** – Open-source agent sandbox infrastructure that gives parallel coding agents isolated workspaces over one shared project base, with MCP and CLI control plus atomic publication. [Docs](https://ephemeral-sandbox.com/docs)
@@ -147,6 +148,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 - **[Playwright MCP](https://github.com/microsoft/playwright-mcp)** – Microsoft's official MCP server for Playwright. Gives any MCP-aware agent a controllable browser.
 - **[Anthropic Computer Use](https://docs.claude.com/en/docs/build-with-claude/computer-use)** – Claude's computer-use tool for controlling a full desktop. Reference Docker image and sample agent loop from Anthropic.
 - **[Agent QA](https://github.com/vostride/agent-qa)** – TypeScript QA agent for natural-language web and mobile tests, persistent test memory, self-healing flows, and MCP-driven execution. [Docs](https://vostride.com/docs/agent-qa) | SDK: Node
+- **[B3IQ Browsers](https://b3iq.org/platform/browsers)** – Managed headless cloud browsers for AI agents with structured scrape, crawl, and interactive browser actions via SDK, CLI, and remote MCP. [Docs](https://docs.b3iq.org/platform/browsers) | SDK: TypeScript, Python
 - **[Browserbase](https://www.browserbase.com)** – Managed headless browsers for AI agents. Session recording, proxying, CAPTCHA handling, and a Stagehand framework. [Docs](https://docs.browserbase.com) | SDK: Python, Node
 - **[Cloudbrowser](https://cloudbrowser.tv)** – Persistent remote Chrome for AI agent workflows. Isolated browser profiles connect through scoped CDP links; pause and resume preserve the browser profile, and Live View lets operators inspect the full desktop. [Docs](https://cloudbrowser.tv/docs)
 - **[Cua](https://cua.ai)** – Open-source drivers and cross-OS sandboxes for building and benchmarking computer-use agents on macOS, Linux, and Windows. [Docs](https://docs.cua.ai)
