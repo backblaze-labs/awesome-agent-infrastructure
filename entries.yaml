@@ -1596,6 +1596,18 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: NeoMundi
+  url: https://neomundi.io/
+  docs_url: https://github.com/neomundi-io/neomundi-runtime-measurement/blob/main/QUICKSTART.md
+  description: Hosted API that returns structured behavior measurements for LLM executions and can link an observation to a signed record for verification.
+  category: observability-and-evaluation
+  github: neomundi-io/neomundi-python-sdk
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-12-16
+
 # ---------------- Guardrails and Governance (additions 2026-11-30) ----------------
 
 - name: NVIDIA NeMo Guardrails
