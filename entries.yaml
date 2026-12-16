@@ -1650,3 +1650,13 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
+
+- name: Buddy Sandboxes
+  url: https://buddy.works/sandboxes
+  docs_url: https://buddy.works/docs/sandboxes
+  description: Isolated Ubuntu machines in the Buddy.Works cloud for AI agents, with sudo, Docker inside, a 50 GB disk kept between sessions, snapshots, and public endpoints. Agents drive them from a TypeScript SDK, the bdy CLI, a REST API, or a remote MCP server.
+  category: execution-sandboxes
+  sdks:
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2026-12-16
