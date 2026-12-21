@@ -1621,6 +1621,20 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Infino
+  url: https://infino.ai
+  docs_url: https://infino.ai/docs
+  description: Embedded library for full-text (BM25), vector, hybrid and SQL search over Parquet files, with the index stored inside the files on local disk or object storage.
+  category: vector-databases
+  github: infino-ai/infino
+  license: Apache-2.0
+  sdks:
+    - {language: Python}
+    - {language: Rust}
+    - {language: Node}
+  b2_integration: ""
+  last_verified: 2026-12-21
+
 # ---------------- Templates and Example Projects (additions 2026-11-30) ----------------
 
 - name: awesome-llm-apps
