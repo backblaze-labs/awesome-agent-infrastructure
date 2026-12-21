@@ -70,6 +70,7 @@ Maintained by [Backblaze](https://www.backblaze.com).
 
 - **[Mem0](https://mem0.ai)** – Memory layer for AI agents. Personalization through user/agent/session memories with semantic recall. [Docs](https://docs.mem0.ai) | SDK: Python, Node
 - **[Letta](https://www.letta.com)** – Open-source agent server focused on long-term memory. Successor to MemGPT; agents are first-class stateful services. [Docs](https://docs.letta.com) | SDK: Python
+- **[ReMynd MCP](https://github.com/move37-com/remynd-mcp)** – MCP server for ReMynd — gives Claude Code, Codex, or any MCP agent access to local photographic memory stored on your computer by default.
 - **[Zep](https://www.getzep.com)** – Memory and context platform for LLM apps. Knowledge-graph-backed user memory with temporal reasoning. [Docs](https://help.getzep.com)
 - **[Agent Commons](https://github.com/MrRex168/agent-commons)** – Open-source continuity layer for persistent AI agents. Preserves identity, memory, state, and relationships across model, runtime, and server changes, with signed portable state, A2A discovery, and MCP/REST interfaces. [Docs](https://github.com/MrRex168/agent-commons#readme)
 - **[Axonio](https://axonio.xyz/)** – Persistent memory for AI agents with vector and graph retrieval, Git-style memory branching, and hosted MCP access. [Docs](https://docs.axonio.xyz/) | SDK: TypeScript
