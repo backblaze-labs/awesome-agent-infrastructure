@@ -1650,3 +1650,15 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
+
+- name: Depot Sandboxes
+  url: https://depot.dev/docs/sandboxes/overview
+  docs_url: https://depot.dev/docs/api/sandbox-sdk-reference
+  description: Isolated Linux microVMs on x86-64 or ARM64 for running code, tests, and agents, created and controlled from a Node.js SDK, with Docker inside the sandbox, command execution, and a filesystem API.
+  category: execution-sandboxes
+  github: depot/sandbox-sdk
+  license: MIT
+  sdks:
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2026-12-22
