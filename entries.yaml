@@ -1609,6 +1609,15 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Trustabl Probe
+  url: https://github.com/trustabl/agent-network-access-probe
+  description: Runs an agent tool in an isolated OpenShell sandbox, observes the network destinations it reaches, and generates a least-privilege OpenShell network_policies draft from that evidence. Static analysis also flags hardcoded credentials and missing timeouts.
+  category: guardrails-and-governance
+  github: trustabl/agent-network-access-probe
+  license: Apache-2.0
+  b2_integration: ""
+  last_verified: 2026-12-22
+
 # ---------------- Vector Databases (additions 2026-11-30) ----------------
 
 - name: Vespa
