@@ -898,6 +898,17 @@
   b2_integration: ""
   last_verified: 2026-04-18
 
+- name: VSKI
+  url: https://vski.ai
+  docs_url: https://docs.vski.ai
+  description: Backend server that keeps an agent's whole state in one place. Collections for facts, graphs for relationships, vector and full-text search for recall, durable workflows for tool steps, and MCP access through the Python SDK.
+  category: memory-and-state
+  sdks:
+    - {language: Python}
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2026-12-22
+
 # ---------------- Tool Protocols and Servers (additions) ----------------
 
 - name: Composio
