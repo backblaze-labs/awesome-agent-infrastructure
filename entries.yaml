@@ -1609,6 +1609,18 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: AIGov Core
+  url: https://github.com/AIGovDev/aigov-core
+  docs_url: https://github.com/AIGovDev/aigov-core/blob/staging/docs/quickstart-runtime.md
+  description: Self-hosted Rust runtime that ingests AI governance evidence, derives ledger-backed policy verdicts, and exports hash-linked audit records for offline verification.
+  category: guardrails-and-governance
+  github: AIGovDev/aigov-core
+  license: AGPL-3.0
+  sdks:
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2026-12-22
+
 # ---------------- Vector Databases (additions 2026-11-30) ----------------
 
 - name: Vespa
