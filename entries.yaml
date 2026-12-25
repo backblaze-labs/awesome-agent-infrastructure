@@ -1496,6 +1496,19 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Drive9
+  url: https://github.com/mem9-ai/drive9
+  docs_url: https://github.com/mem9-ai/drive9/tree/main/clients/drive9-js
+  description: Persistent workspace for AI agents that lets separate sandboxes share files and publish a group of file changes atomically with conflict detection.
+  category: memory-and-state
+  github: mem9-ai/drive9
+  license: Apache-2.0
+  sdks:
+    - {language: TypeScript}
+    - {language: Go}
+  b2_integration: ""
+  last_verified: 2026-12-25
+
 # ---------------- Tool Protocols and Servers (additions 2026-11-30) ----------------
 
 - name: agentgateway
