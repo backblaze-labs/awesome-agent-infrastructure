@@ -1584,6 +1584,17 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: TinyFish
+  url: https://tinyfish.ai
+  docs_url: https://docs.tinyfish.ai
+  description: Web search, page fetch, and browser automation APIs for AI agents, with a hosted MCP server and Python and TypeScript SDKs.
+  category: browser-and-computer-use
+  sdks:
+    - {language: Python (pip install tinyfish)}
+    - {language: TypeScript (npm install @tiny-fish/sdk)}
+  b2_integration: ""
+  last_verified: 2026-12-26
+
 # ---------------- Observability and Evaluation (additions 2026-11-30) ----------------
 
 - name: Promptfoo
