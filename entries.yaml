@@ -381,6 +381,16 @@
   b2_integration: ""
   last_verified: 2026-09-22
 
+- name: MartLLM MCP
+  url: https://github.com/AL-Global-Org/martllm-mcp-local
+  docs_url: https://martllm.com/docs/mcp
+  description: "MCP server for a media marketplace: lists image, video, music and audio models with the cheapest offer price on each, quotes the cost of a request, and refuses to run it above the ceiling you pass."
+  category: tool-protocols-and-servers
+  github: AL-Global-Org/martllm-mcp-local
+  license: MIT
+  b2_integration: ""
+  last_verified: 2026-12-26
+
 # ---------------- Execution Sandboxes ----------------
 
 - name: E2B
