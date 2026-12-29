@@ -1650,3 +1650,8 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
+
+- name: ChronoVM
+  url: https://chronovm.com
+  category: execution-sandboxes
+  description: Live Linux 6.12 KVM microVMs built for parallel coding agent swarms with 2.75 ms 4-vCPU SMP RAM+disk forks, 50 ms 3-way Merkle merge, live zero-reboot CPU/RAM scaling, Tier-0 Wasm isolates, $0/hr HITL freeze, and remote MCP server.
