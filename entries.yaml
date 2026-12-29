@@ -499,6 +499,16 @@
   b2_integration: ""
   last_verified: 2026-11-17
 
+- name: LibreSBX
+  url: https://github.com/lirazsiri/libresbx
+  docs_url: https://github.com/lirazsiri/libresbx#quick-start
+  description: Runs coding agents on a copy of a Git repository in a local Linux microVM and fetches their commits for review on the host.
+  category: execution-sandboxes
+  github: lirazsiri/libresbx
+  license: GPL-3.0-or-later
+  b2_integration: ""
+  last_verified: 2026-12-29
+
 # ---------------- Browser and Computer Use ----------------
 
 - name: Browserbase
