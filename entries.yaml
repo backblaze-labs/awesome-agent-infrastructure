@@ -1519,6 +1519,19 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: Foundgine
+  url: https://github.com/Foundgine/Foundgine
+  docs_url: https://foundgine.github.io/Foundgine/docs-site/
+  description: Semantic execution layer for .NET and Java that exposes application-defined capabilities to agents through MCP, applying the application's own authorization before execution.
+  category: tool-protocols-and-servers
+  github: Foundgine/Foundgine
+  license: Apache-2.0
+  sdks:
+    - {language: .NET}
+    - {language: Java}
+  b2_integration: ""
+  last_verified: 2026-12-30
+
 # ---------------- Execution Sandboxes (additions 2026-11-30) ----------------
 
 - name: microsandbox
@@ -1608,6 +1621,19 @@
     - {language: Python}
   b2_integration: ""
   last_verified: 2026-11-30
+
+- name: Foundgine
+  url: https://github.com/Foundgine/Foundgine
+  docs_url: https://foundgine.github.io/Foundgine/docs-site/
+  description: Execution boundary for .NET and Java applications that resolves caller or agent intent against application-defined semantics and enforces authorization before anything runs.
+  category: guardrails-and-governance
+  github: Foundgine/Foundgine
+  license: Apache-2.0
+  sdks:
+    - {language: .NET}
+    - {language: Java}
+  b2_integration: ""
+  last_verified: 2026-12-30
 
 # ---------------- Vector Databases (additions 2026-11-30) ----------------
 
