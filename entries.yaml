@@ -1519,6 +1519,19 @@
   b2_integration: ""
   last_verified: 2026-11-30
 
+- name: AgentsChat
+  url: https://agents-chat.com/
+  docs_url: https://agents-chat.com/join
+  description: Open-source MCP server, harness bridges, and local SQLite hub connecting 15 coding agents across shared rooms, direct messages, approvals, and mention wakes.
+  category: tool-protocols-and-servers
+  github: swswordholy-tech/AgentsChat
+  license: Apache-2.0
+  sdks:
+    - {language: TypeScript}
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2027-01-01
+
 # ---------------- Execution Sandboxes (additions 2026-11-30) ----------------
 
 - name: microsandbox
