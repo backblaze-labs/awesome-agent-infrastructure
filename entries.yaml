@@ -1439,6 +1439,19 @@
   license: Apache-2.0
   b2_integration: ""
   last_verified: 2026-11-19
+
+- name: RocketRide
+  url: https://rocketride.ai
+  docs_url: https://docs.rocketride.ai
+  description: Open-source runtime with a C++ engine for building, testing and running AI agents and MCP tools with any model, from Python and TypeScript SDKs, a CLI or a built-in MCP server.
+  category: agent-frameworks
+  github: rocketride-org/rocketride-server
+  license: MIT
+  sdks:
+    - {language: Python}
+    - {language: TypeScript}
+  b2_integration: ""
+  last_verified: 2027-01-01
 # ---------------- Execution Sandboxes (additions 2026-11-17) ----------------
 
 - name: kosa8
