@@ -1650,3 +1650,14 @@
     - {language: TypeScript}
   b2_integration: ""
   last_verified: 2026-11-24
+
+- name: Tangle Sandbox
+  url: https://tangle.tools/sandbox
+  docs_url: https://docs.tangle.tools
+  description: Hosted sandboxes for AI agents that run as Firecracker microVMs or Docker containers, with snapshots, forks, an outbound network allowlist, and a spending cap per sandbox.
+  category: execution-sandboxes
+  sdks:
+    - {language: TypeScript}
+    - {language: Python}
+  b2_integration: ""
+  last_verified: 2027-01-02
